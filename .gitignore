@@ -1,0 +1,18 @@
+# Unreal generated
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE
+.vs/
+.idea/
+*.sln
+*.suo
+*.DotSettings.user
+.vsconfig
+
+# Course and marketplace art (not redistributable)
+/Content/
